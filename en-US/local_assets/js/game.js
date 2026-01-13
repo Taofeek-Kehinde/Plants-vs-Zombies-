@@ -1,0 +1,1 @@
+var _gameDisplayName="Plants vs. Zombies - Game of the Year";var _domain="acer";try{var _gameDescription="Plants vs. Zombies- Game of the Year edition includes brand NEW content!"}catch(e){var _gameDescription=""};
